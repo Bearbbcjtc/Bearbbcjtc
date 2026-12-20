@@ -2,6 +2,15 @@
 
 **AI agents · Visual analytics · Scientific software**
 
+<a href="https://hao-wang-portfolio.bearbbcjtc.chatgpt.site">
+<picture>
+  <source media="(prefers-color-scheme: dark) and (min-width: 720px)" srcset="assets/research-waves-desktop-dark.png 3x">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-waves-dark.png">
+  <source media="(min-width: 720px)" srcset="assets/research-waves-desktop-light.png 3x">
+  <img align="right" src="assets/research-waves-light.png" alt="Research connections across 74 examples in Agentic AI, Graph AI, Visual Analytics, Scientific Software and Design">
+</picture>
+</a>
+
 I am a PhD candidate in **Computer Graphics Technology** at **Purdue University**, in the **School of Applied and Creative Computing**, expecting to graduate in **August 2027**. I build software that connects complex research data, analytical methods, and interactive interfaces.
 
 My work spans protocol-grounded AI agents, biomedical research infrastructure, and graph learning for geospatial visualization. I care about making analytical decisions inspectable and evaluating software with reproducible tests and controlled experiments.
