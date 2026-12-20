@@ -4,9 +4,9 @@
 
 <a href="https://hao-wang-portfolio.bearbbcjtc.chatgpt.site">
 <picture>
-  <source media="(prefers-color-scheme: dark) and (min-width: 720px)" srcset="assets/research-waves-desktop-dark.png 3x">
+  <source media="(prefers-color-scheme: dark) and (min-width: 1080px)" srcset="assets/research-waves-desktop-dark.png 3x">
   <source media="(prefers-color-scheme: dark)" srcset="assets/research-waves-dark.png">
-  <source media="(min-width: 720px)" srcset="assets/research-waves-desktop-light.png 3x">
+  <source media="(min-width: 1080px)" srcset="assets/research-waves-desktop-light.png 3x">
   <img align="right" src="assets/research-waves-light.png" alt="Research connections across 74 examples in Agentic AI, Graph AI, Visual Analytics, Scientific Software and Design">
 </picture>
 </a>
